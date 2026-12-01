@@ -1,7 +1,0 @@
-{
-  "latestVersion": "1.1.4",
-  "versionCode": 6,
-  "downloadUrl": "https://github.com/salman-anik/AnaBook/releases/latest",
-  "apkDownloadUrl": "https://github.com/salman-anik/AnaBook/releases/latest/download/AnaBook.apk",
-  "releaseNotes": "AnaBook v1.1.4 — Fixed Android in-app APK installer (REQUEST_INSTALL_PACKAGES + proper intent flags + post-restart cleanup), download validation, and full Series & Collections Drive shortcut support."
-}
